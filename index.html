@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>Slide-reveal Animation Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <p class="eyebrow">INTERACTIVE CSS GALLERY</p>
+      <h1>Slide-reveal Animation</h1>
+      <p>Tap or hover over a project card to reveal its image.</p>
+    </header>
+
+    <section class="gallery" aria-label="Project image gallery">
+      <article class="gallery-item purple" tabindex="0" role="button" aria-label="Reveal Project A image" aria-expanded="false">
+        <img src="assets/project-a.svg" alt="Mountain cabin in a forest">
+        <div class="reveal-panel"><span>PROJECT A</span></div>
+      </article>
+
+      <article class="gallery-item blue" tabindex="0" role="button" aria-label="Reveal Project B image" aria-expanded="false">
+        <img src="assets/project-b.svg" alt="Ocean and coastal cliffs">
+        <div class="reveal-panel"><span>PROJECT B</span></div>
+      </article>
+
+      <article class="gallery-item green" tabindex="0" role="button" aria-label="Reveal Project C image" aria-expanded="false">
+        <img src="assets/project-c.svg" alt="Sunlit golden field">
+        <div class="reveal-panel"><span>PROJECT C</span></div>
+      </article>
+
+      <article class="gallery-item orange" tabindex="0" role="button" aria-label="Reveal Project D image" aria-expanded="false">
+        <img src="assets/project-d.svg" alt="Abstract botanical artwork">
+        <div class="reveal-panel"><span>PROJECT D</span></div>
+      </article>
+    </section>
+
+    <p class="interaction-note">Move your pointer over a card, or click / press Enter to toggle the reveal.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
